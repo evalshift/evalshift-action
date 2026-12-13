@@ -1,5 +1,5 @@
 name: EvalShift
-description: Run EvalShift, push a hosted run, update PR comments, and gate on regressions.
+description: Test LLM migrations for AI agents in CI. Compare outputs and tool calls, post PR comments, and block regressions.
 
 branding:
   icon: bar-chart-2
